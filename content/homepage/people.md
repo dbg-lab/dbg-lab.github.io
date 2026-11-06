@@ -41,12 +41,12 @@ Dr. Goodman is an Assistant Professor in the [Department of Cancer Biology](http
 {{< lab-member-card 
     image="/images/people/seth-anderson.png"
     name="Seth Anderson"
-    title="MD-PhD Rotation Student"
+    title="MD-PhD Student"
 >}}
 
 {{< lab-member-card 
-    image="/images/people/courtney-kernick.png"
-    name="Courtney Kernick"
+    image="/images/people/andrew-devaney.png"
+    name="Andrew Devaney"
     title="PhD Rotation Student"
 >}}
 
@@ -94,6 +94,11 @@ Dr. Goodman is an Assistant Professor in the [Department of Cancer Biology](http
 
 {{< alumni-section >}}
 {{< lab-alumni >}}
+{{< lab-alumni-card
+    image="/images/people/courtney-kernick.png"
+    name="Courtney Kernick"
+    title="Former Immunology Ph.D. Rotation Student"
+>}}
 {{< lab-alumni-card
     image="/images/people/seth-eisenberg.png"
     name="Seth Eisenberg, M.S.E."
