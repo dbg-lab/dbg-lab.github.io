@@ -64,12 +64,6 @@ Dr. Goodman is an Assistant Professor in the [Department of Cancer Biology](http
     title="Undergraduate Researcher"
 >}}
 
-{{< lab-member-card 
-    image="/images/people/risa-garg.png"
-    name="Risa Garg"
-    title="Undergraduate Researcher"
->}}
-
 {{< lab-members-break >}}
 
 {{< lab-member-card 
@@ -94,6 +88,12 @@ Dr. Goodman is an Assistant Professor in the [Department of Cancer Biology](http
 
 {{< alumni-section >}}
 {{< lab-alumni >}}
+{{< lab-alumni-card
+    image="/images/people/risa-garg.png"
+    name="Risa Garg"
+    title="Former Undergraduate Researcher"
+>}}
+
 {{< lab-alumni-card
     image="/images/people/courtney-kernick.png"
     name="Courtney Kernick"
