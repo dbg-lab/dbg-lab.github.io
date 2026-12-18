@@ -38,6 +38,14 @@ Dr. Goodman is an Assistant Professor in the [Department of Cancer Biology](http
     title="Research Specialist"
 >}}
 
+{{< lab-member-card
+    image="/images/people/gloria-liu.png"
+    name="Gloria Liu"
+    title="Research Specialist"
+>}}
+
+{{< lab-members-break >}}
+
 {{< lab-member-card 
     image="/images/people/seth-anderson.png"
     name="Seth Anderson"
@@ -114,12 +122,6 @@ Dr. Goodman is an Assistant Professor in the [Department of Cancer Biology](http
 {{< lab-alumni-card
     image="/images/people/anya-lin.jpg"
     name="Anya Lin"
-    title="Former Undergraduate Researcher"
->}}
-
-{{< lab-alumni-card
-    image="/images/people/gloria-liu.jpg"
-    name="Gloria Liu"
     title="Former Undergraduate Researcher"
 >}}
 
