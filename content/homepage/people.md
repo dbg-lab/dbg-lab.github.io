@@ -35,13 +35,13 @@ Dr. Goodman is an Assistant Professor in the [Department of Cancer Biology](http
 {{< lab-member-card 
     image="/images/people/ahmed-azhar.png"
     name="Ahmed Azhar"
-    title="Research Specialist"
+    title="Senior Associate Scientist"
 >}}
 
 {{< lab-member-card
     image="/images/people/gloria-liu.png"
     name="Gloria Liu"
-    title="Research Specialist"
+    title="Associate Scientist"
 >}}
 
 {{< lab-members-break >}}
