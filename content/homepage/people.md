@@ -59,7 +59,7 @@ Dr. Goodman is an Assistant Professor in the [Department of Cancer Biology](http
 >}}
 
 {{< lab-member-card 
-    image="/images/people/placeholder.svg"
+    image="/images/people/samyuktha-anand.png"
     name="Samyuktha Anand"
     title="Incoming Bioengineering Masters Student"
 >}}
