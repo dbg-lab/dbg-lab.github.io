@@ -21,6 +21,17 @@ enableEmoji = true
     [markup.goldmark.renderer]
       unsafe = true
 
+# Serve the CV submodule's PDF at both historical download URLs.
+[[module.mounts]]
+  source = "static"
+  target = "static"
+[[module.mounts]]
+  source = "cv/cv-noprep.pdf"
+  target = "static/files/dbg_cv.pdf"
+[[module.mounts]]
+  source = "cv/cv-noprep.pdf"
+  target = "static/doc/dbg_cv.pdf"
+
 # Theme-specific variables `.Site.Params.myParamName`
 [params]
 
@@ -103,7 +114,7 @@ enableEmoji = true
 
     [[params.social_links]]
         title = "Download my CV"
-        url = "/files/dbg_cv.pdf"  # Adjust this path to where you store your CV
+        url = "https://raw.githubusercontent.com/dbgoodman/dbg_cv/master/cv-noprep.pdf"
         icon = "custom-cv-icon"  # Custom class for styling
         last = true
 
